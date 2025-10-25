@@ -1,0 +1,2 @@
+# bottrading
+cài bot
